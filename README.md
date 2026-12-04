@@ -78,5 +78,3 @@ All five structured prompting strategies were applied and assessed across multip
 
 Accordingly, the evaluation was completed with consistent findings, confirming that iteratively combining persona, audience context, strict boundaries, and a defined layout generates the clearest, most reliable, and easiest-to-study summary for undergraduate students while maintaining practical response speed.
 
-
-](https://github.com/RUDESH-KANNA-R/PROMPT-ENGINEERING.git)
